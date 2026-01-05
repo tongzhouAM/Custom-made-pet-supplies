@@ -1,0 +1,7 @@
+{
+  "name": "PawStudio AI - 宠物私人订制",
+  "description": "基于AI绘画技术的宠物艺术肖像与生活用品私人订制平台",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
